@@ -1,4 +1,4 @@
-package com.carriez.flutter_hbb
+package com.skey.windowskey
 
 /**
  * Handle events from flutter
